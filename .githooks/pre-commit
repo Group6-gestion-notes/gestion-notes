@@ -1,0 +1,38 @@
+#!/bin/sh
+# pre-commit : refuse .env, cles privees et fichiers de plus de 5 Mo.
+
+limite=5242880
+erreur=0
+fichiers=$(git diff --cached --name-only --diff-filter=ACM)
+
+IFS='
+'
+for f in $fichiers; do
+  nom=$(basename "$f")
+
+  case "$nom" in
+    .env.example) ;;
+    .env|.env.*)
+      echo "ERREUR : fichier d'environnement interdit : $f"
+      erreur=1 ;;
+  esac
+
+  case "$nom" in
+    *.pem|*.key|id_rsa|id_ed25519)
+      echo "ERREUR : cle privee interdite : $f"
+      erreur=1 ;;
+  esac
+
+  if git show ":$f" | grep -q -e "-----BEGIN [A-Z ]*PRIVATE KEY-----"; then
+    echo "ERREUR : le fichier contient une cle privee : $f"
+    erreur=1
+  fi
+
+  taille=$(git cat-file -s ":$f")
+  if [ "$taille" -gt "$limite" ]; then
+    echo "ERREUR : fichier de plus de 5 Mo : $f"
+    erreur=1
+  fi
+done
+
+exit $erreur
