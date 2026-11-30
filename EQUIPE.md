@@ -8,4 +8,4 @@ Complétez une ligne par membre. Le login GitHub doit être celui qui apparaît 
 
 | (à compléter) | hotclarisse69-cell | RSI | Hooks et intégration continue |
 | (à compléter) | Soolkiiing | RSI | Automatisations et site |
-| (à compléter) | PhKiller-CM237 | RSI | Documentation et pilotage |
+| EDZOA AHANDA | PhKiller-CM237 | RSI | Documentation et pilotage |
