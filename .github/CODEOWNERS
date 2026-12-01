@@ -2,14 +2,14 @@
 *                              @ngankoue-joel
 
 # Hooks et intégration continue
-/.githooks/                    @hotclarisse69-cell
-/.github/workflows/ci.yml      @hotclarisse69-cell
+/.githooks/                    @Soolkiiing
+/.github/workflows/ci.yml      @Soolkiiing
 
 # Release automatique et site GitHub Pages
-/.github/workflows/release.yml @Soolkiiing
-/.github/workflows/pages.yml   @Soolkiiing
-/outils/construire_site.py     @Soolkiiing
-/site/                         @Soolkiiing
+/.github/workflows/release.yml @hotclarisse69-cell
+/.github/workflows/pages.yml   @hotclarisse69-cell
+/outils/construire_site.py     @hotclarisse69-cell
+/site/                         @hotclarisse69-cell
 
 # Documentation et pilotage
 /CONTRIBUTING.md               @PhKiller-CM237
