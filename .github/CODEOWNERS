@@ -1,0 +1,16 @@
+# Propriétaire par défaut : tout le dépôt
+*                              @ngankoue-joel
+
+# Hooks et intégration continue
+/.githooks/                    @Soolkiiing
+/.github/workflows/ci.yml      @Soolkiiing
+
+# Release automatique et site GitHub Pages
+/.github/workflows/release.yml @hotclarisse69-cell
+/.github/workflows/pages.yml   @hotclarisse69-cell
+/outils/construire_site.py     @hotclarisse69-cell
+/site/                         @hotclarisse69-cell
+
+# Documentation et pilotage
+/CONTRIBUTING.md               @PhKiller-CM237
+/EQUIPE.md                     @PhKiller-CM237
