@@ -5,6 +5,6 @@ Complétez une ligne par membre. Le login GitHub doit être celui qui apparaît 
 | Nom et prénom | Login GitHub | Spécialité | Rôle principal dans le projet |
 |---|---|---|---|
 | NGANKOUE Joël | ngankoue-joel | RSI | Dépôt et organisation |
-| (à compléter) | Soolkiiing | RSI | Hooks et intégration continue |
-| (à compléter) | hotclarisee69-cell | RSI | Automatisations et site |
+| DJIKAO LORENZO | Soolkiing | RSI | Hooks et intégration continue |
+| EBESSA JOSEPHINE | Soolkiiing | RSI | Automatisations et site |
 | EDZOA AHANDA | PhKiller-CM237 | RSI | Documentation et pilotage |

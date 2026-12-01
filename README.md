@@ -27,6 +27,10 @@ pytest
 ruff check .
 ```
 
+## Site du projet
+
+Le site est disponible sur [GitHub Pages](https://group6-gestion-notes.github.io/gestion-notes/).
+
 ## Organisation du dépôt
 
 | Dossier | Contenu |
