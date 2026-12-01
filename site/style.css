@@ -14,4 +14,14 @@ table { border-collapse: collapse; width: 100%; }
 th { background: var(--bleu); color: #fff; text-align: left; }
 th, td { border: 1px solid #D5DAE3; padding: .4rem .6rem; }
 tr:nth-child(even) td { background: var(--fond); }
+.tableau-notes { overflow-x: auto; margin: 1rem 0 2rem; border-radius: .5rem; }
+.tableau-notes table { min-width: 42rem; }
+.tableau-notes caption { text-align: left; color: var(--gris); padding: .5rem 0; }
+.tableau-notes tbody th { background: #fff; color: #1F2937; }
+.tableau-notes tbody tr:nth-child(even) th { background: var(--fond); }
+.tableau-notes td, .tableau-notes th { padding: .75rem; }
+.moyenne { font-weight: bold; font-variant-numeric: tabular-nums; }
+.statut { display: inline-block; border-radius: 1rem; padding: .15rem .6rem; font-weight: bold; }
+.admis { color: #166534; background: #DCFCE7; }
+.ajourne { color: #991B1B; background: #FEE2E2; }
 footer { max-width: 52rem; margin: 2rem auto; padding: 0 1.5rem; color: var(--gris); font-size: .9rem; }
