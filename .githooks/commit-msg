@@ -7,7 +7,7 @@ case "$premiere_ligne" in
   "Merge "*|"Revert "*|"fixup! "*|"squash! "*) exit 0 ;;
 esac
 
-motif='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-zA-Z0-9_-]+\))?!?: .+'
+motif='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-zA-Z0-9_./-]+\))?!?: .+'
 
 if ! printf '%s\n' "$premiere_ligne" | grep -Eq "$motif"; then
   echo "ERREUR : message de commit refuse."
