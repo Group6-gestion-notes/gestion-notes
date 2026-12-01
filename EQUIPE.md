@@ -6,5 +6,5 @@ Complétez une ligne par membre. Le login GitHub doit être celui qui apparaît 
 |---|---|---|---|
 | NGANKOUE Joël | ngankoue-joel | RSI | Dépôt et organisation |
 | DJIKAO LORENZO | Soolkiing | RSI | Hooks et intégration continue |
-| EBESSA JOSEPHINE | Soolkiiing | RSI | Automatisations et site |
+| EBESSA JOSEPHINE | hotclarisse69-cell | RSI | Automatisations et site |
 | EDZOA AHANDA | PhKiller-CM237 | RSI | Documentation et pilotage |

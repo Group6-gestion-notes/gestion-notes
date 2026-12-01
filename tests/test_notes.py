@@ -48,3 +48,9 @@ def test_cli_affiche_les_statistiques(tmp_path, capsys):
     assert "Médiane                 : 12.00" in sortie
     assert "Écart (max - min)       : 8.00" in sortie
     assert "Taux de réussite        : 67%" in sortie
+
+
+def test_mention_excellent():
+    assert mention(17.99) == "Très bien"
+    assert mention(18) == "Excellent"
+    assert mention(20) == "Excellent"
