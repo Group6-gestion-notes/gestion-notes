@@ -18,7 +18,13 @@ pip install -e ".[dev]"
 ```bash
 python -m gestion_notes donnees/exemple.csv
 python -m gestion_notes donnees/exemple.csv --export classement.csv
+python -m gestion_notes donnees/exemple.csv --tri nom
+python -m gestion_notes donnees/exemple.csv --tri moyenne
 ```
+
+Le tri par moyenne décroissante est utilisé par défaut. `--tri nom` trie les
+lignes par ordre alphabétique en conservant le rang obtenu par moyenne.
+Le tri choisi s'applique aussi à l'export CSV.
 
 ## Tests
 
