@@ -1,3 +1,6 @@
+import pytest
+
+from gestion_notes.__main__ import main
 from gestion_notes.notes import admis, mention, moyenne
 
 
@@ -16,3 +19,32 @@ def test_mentions():
 def test_admis():
     assert admis(10)
     assert not admis(9.99)
+
+def test_moyenne_liste_vide():
+    with pytest.raises(ValueError, match="aucune note"):
+        moyenne([])
+
+def test_cli_avertit_pour_un_etudiant_sans_note(tmp_path, capsys):
+    fichier = tmp_path / "notes.csv"
+    fichier.write_text("Abena;12;14\nGaston;\n", encoding="utf-8")
+    main([str(fichier)])
+    sortie = capsys.readouterr()
+    assert "Abena" in sortie.out
+    assert "Gaston" not in sortie.out
+    assert "Gaston" in sortie.err
+
+def test_cli_affiche_les_statistiques(tmp_path, capsys):
+    fichier = tmp_path / "notes.csv"
+    fichier.write_text(
+        "Abena;12;12\nBella;8;8\nCarine;16;16\n",
+        encoding="utf-8",
+    )
+
+    main([str(fichier)])
+
+    sortie = capsys.readouterr().out
+
+    assert "Moyenne de la promotion : 12.00" in sortie
+    assert "Médiane                 : 12.00" in sortie
+    assert "Écart (max - min)       : 8.00" in sortie
+    assert "Taux de réussite        : 67%" in sortie

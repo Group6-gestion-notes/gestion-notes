@@ -1,0 +1,19 @@
+#!/bin/sh
+# commit-msg : refuse un message qui ne suit pas Conventional Commits.
+
+premiere_ligne=$(head -n 1 "$1")
+
+case "$premiere_ligne" in
+  "Merge "*|"Revert "*|"fixup! "*|"squash! "*) exit 0 ;;
+esac
+
+motif='^(feat|fix|docs|style|refactor|perf|test|build|ci|chore|revert)(\([a-zA-Z0-9_-]+\))?!?: .+'
+
+if ! printf '%s\n' "$premiere_ligne" | grep -Eq "$motif"; then
+  echo "ERREUR : message de commit refuse."
+  echo "  Recu    : $premiere_ligne"
+  echo "  Attendu : type(portee): description"
+  echo "  Types   : feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert"
+  echo "  Exemple : feat(hooks): refuser les messages invalides"
+  exit 1
+fi
