@@ -3,7 +3,7 @@
 
 limite=5242880
 erreur=0
-fichiers=$(git diff --cached --name-only --diff-filter=ACM)
+fichiers=$(git diff --cached --name-only --diff-filter=ACMR)
 
 IFS='
 '
